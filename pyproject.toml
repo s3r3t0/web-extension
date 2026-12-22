@@ -9,7 +9,7 @@ dependencies = ["Flask~=3.1", "cryptography~=51.0.1"]
 [dependency-groups]
 dev = ["pre-commit~=4.7.0", "tox~=4.30"]
 docs = ["zensical~=0.1.1", "mkdocstrings-python~=2.0"]
-lint = ["ruff~=0.17.0", "ty~=1.4.0"]
+lint = ["ruff~=0.17.0", "ty>=1.4,<1.6"]
 test = [
     "playwright~=1.63",
     "pytest~=9.2.0",
